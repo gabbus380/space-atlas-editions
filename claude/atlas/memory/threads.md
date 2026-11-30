@@ -432,3 +432,13 @@ Episodes:
 - Vulcan Centaur: failed 15 Nov; cause and next flight unknown.
 - NASA Mars fleet: new 24 Nov, headline only.
 - Blue Origin, Swift, Telesat Lightspeed, Matera, Starship, H3: no source today, not filed.
+
+
+## 2026-11-30
+- Pakistan astronaut: returning 30 Nov; landing details unknown.
+- Ariane 6: next 17 Dec Metop-SGB1.
+- ESA, EU, Rome: 15 Dec; MaiaSpace unsigned.
+- Artemis: proposals due 8 Dec.
+- Starshield Ukraine: mid-2027 hope unchanged.
+- Vulcan: cause and next flight unknown.
+- Blue Origin, Swift, Matera: no source, not filed.
