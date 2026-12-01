@@ -442,3 +442,14 @@ Episodes:
 - Starshield Ukraine: mid-2027 hope unchanged.
 - Vulcan: cause and next flight unknown.
 - Blue Origin, Swift, Matera: no source, not filed.
+
+
+## 2026-12-01
+- SpaceX one million satellites: FCC approval 25 November; conditions unknown; top story.
+- Ariane 6: VA271 launched 24 November; next 17 December Metop-SGB1.
+- ESA/EU: Commission fund 5x 18 November; Rome 15 December.
+- Artemis: proposals due 8 December.
+- Starshield Ukraine: 12 November; no SpaceX statement; mid-2027 hope unchanged.
+- Vulcan Centaur: failed 15 November; cause and next flight unknown.
+- Blue Origin: January return unconfirmed; no source.
+- Swift, Matera, Telesat Lightspeed: unchanged, not filed.

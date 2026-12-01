@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-01",
+  "headline": "FCC approves SpaceX one-million-satellite orbital data centre constellation",
+  "summary": [
+    "The United States Federal Communications Commission approved SpaceX's constellation of one million orbital data centre satellites on the twenty-fifth of November, and the conditions are not known.",
+    "Ariane 6 flew its tenth mission on the twenty-fourth of November with thirty-six Amazon Leo satellites and has set the seventeenth of December for its next launch.",
+    "In Australia, Curtin University has signed with SSC Space for three Binar satellite missions.",
+    "The European Commission has recommended raising its competition fund five-fold.",
+    "The dates to watch are the eighth of December for Artemis proposals and the fifteenth of December in Rome."
+  ],
+  "bottom_line": "The SpaceX approval stands with its conditions unpublished and astronomers objecting. The next date that matters is the eighth of December, when Artemis proposals are due.",
+  "global": [
+    {
+      "date": "2026-11-25",
+      "iso3": [
+        "USA"
+      ],
+      "status": "event",
+      "priority": "P1",
+      "exposure": "policy risk",
+      "title": "FCC approves SpaceX one-million-satellite orbital data centre constellation",
+      "summary": "The Federal Communications Commission approved the constellation on the twenty-fifth of November. Its conditions are not known. Astronomers in Spain and elsewhere have objected.",
+      "why": "The approval sets a licensing precedent for very large constellations. The conditions will decide how far it constrains other operators and astronomy.",
+      "sources": [
+        {
+          "outlet": "Via Satellite",
+          "url": "http://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/?itm_source=parsely-api",
+          "language": "en",
+          "type": "press"
+        },
+        {
+          "outlet": "El País",
+          "url": "https://elpais.com/ciencia/2026-11-26/los-astronomos-se-rebelan-contra-el-permiso-de-elon-musk-para-desplegar-un-millon-de-centros-de-datos-en-el-espacio.html",
+          "language": "es",
+          "type": "national-language"
+        }
+      ],
+      "bar": "Conditions not in packet; do not state them."
+    },
+    {
+      "date": "2026-11-24",
+      "iso3": [
+        "USA"
+      ],
+      "status": "agreement",
+      "priority": "P3",
+      "exposure": "context",
+      "title": "Cerberus Capital Management acquires Airbus U.S. Space and Defense satellite manufacturing business",
+      "summary": "Cerberus has bought the satellite manufacturing business of Airbus U.S. Space and Defense. Price and closing date are not in the packet.",
+      "why": "Ownership of a United States satellite manufacturer moves from a European prime to a private equity firm. Buyers and customers will watch for changes to the program.",
+      "sources": [
+        {
+          "outlet": "Via Satellite",
+          "url": "http://www.satellitetoday.com/finance/2026/11/24/cerberus-capital-management-acquires-satellite-manufacturing-business-from-airbus-u-s-space-defense/?itm_source=parsely-api",
+          "language": "en",
+          "type": "press"
+        }
+      ],
+      "bar": "No price."
+    },
+    {
+      "date": "2026-11-12",
+      "iso3": [
+        "UKR",
+        "USA"
+      ],
+      "status": "statement",
+      "priority": "P2",
+      "exposure": "policy risk",
+      "title": "Ukraine says Starshield access has been further restricted",
+      "summary": "Ukraine said on the twelfth of November that access to Starshield was further restricted. SpaceX has made no public statement. The hope of mid twenty twenty-seven is unchanged.",
+      "why": "Ukraine's military connectivity depends on a private operator's access decisions. The absence of a SpaceX statement leaves the terms unclear.",
+      "sources": [
+        {
+          "outlet": "Via Satellite",
+          "url": "https://www.satellitetoday.com/government-military/2026/11/12/ukraine-reports-more-restrictions-to-starshield-access/",
+          "language": "en",
+          "type": "press"
+        }
+      ],
+      "bar": "Ukrainian claim only; no SpaceX response."
+    }
+  ],
+  "regions": [
+    {
+      "id": "esa_eu",
+      "name": "ESA and EU",
+      "items": [
+        {
+          "date": "2026-11-24",
+          "iso3": [
+            "FRA"
+          ],
+          "status": "event",
+          "priority": "P2",
+          "exposure": "context",
+          "title": "ArianeGroup flies Ariane 6 with 36 Amazon Leo satellites and sets 17 December for Metop-SGB1",
+          "summary": "Ariane 6 flew its tenth mission on the twenty-fourth of November with thirty-six Amazon Leo satellites. The next launch is set for the seventeenth of December with the Metop-SGB1 weather satellite.",
+          "why": "Ariane 6 now has a ten-flight record and a dated next mission. The December flight is its first institutional weather payload in this run.",
+          "sources": [
+            {
+              "outlet": "ArianeGroup",
+              "url": "https://www.ariane.group/en/news/ariane-6-successfully-transports-another-36-amazon-leo-satellites-into-orbit-on-its-10th-flight/",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "ArianeGroup",
+              "url": "https://www.ariane.group/en/news/ariane-6-nachster-start-am-17-dezember-2026-mit-dem-wettersatelliten-metop-sgb1/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Company page counted once as the company."
+        },
+        {
+          "date": "2026-11-18",
+          "iso3": [
+            "BEL"
+          ],
+          "status": "statement",
+          "priority": "P2",
+          "exposure": "opportunity",
+          "title": "European Commission recommends raising its competition fund five-fold for space",
+          "summary": "The Commission recommended on the eighteenth of November a five-fold increase of the competition fund to mobilise the space industry. Rome on the fifteenth of December is the next date.",
+          "why": "A larger fund would widen funding for European launch and satellite firms. It remains a recommendation until adopted.",
+          "sources": [
+            {
+              "outlet": "Via Satellite",
+              "url": "https://www.satellitetoday.com/government-military/2026/11/18/european-commission-recommends-increasing-competition-fund-5x-to-mobilize-space-industry/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Recommendation, not adopted."
+        }
+      ]
+    },
+    {
+      "id": "cee",
+      "name": "Central and Eastern Europe",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "LTU",
+            "ROU"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "Lithuanian and Romanian commentary turns to Russian satellite links and European autonomy",
+          "summary": "No fresh event. Lithuanian coverage examines Russia's Starlink analogue and Ukraine's race against time. A Romanian interview sets out the country's move from presence to relevance in space security.",
+          "why": "The region's debate is about security and autonomy rather than new contracts. The next date touching it is Rome on the fifteenth of December.",
+          "sources": [
+            {
+              "outlet": "TV3 Lietuva",
+              "url": "https://www.tv3.lt/naujiena/naujienos/rusijai-kritiskai-svarbus-starlink-analogas-palydovai-zombiai-ir-ukrainos-lenktynes-su-laiku-n1553523",
+              "language": "lt",
+              "type": "national-language"
+            },
+            {
+              "outlet": "Atlas News România",
+              "url": "https://www.atlasnews.ro/interviu-ulpia-elena-botezatu-securitate-spatiala-autonomia-europei-romania/",
+              "language": "ro",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Commentary and headline only."
+        }
+      ]
+    },
+    {
+      "id": "nordics",
+      "name": "Nordics",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "NOR"
+          ],
+          "status": "agreement",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Norwegian Space Directorate and Canadian Space Agency sign new Arctic space agreement",
+          "summary": "The directorate and the Canadian Space Agency signed a new agreement for closer space cooperation in the Arctic. The directorate also notes a record gathering at Andøya on jamming of timing and navigation systems.",
+          "why": "Norway adds a North American partner for Arctic work. Jamming is a growing concern for the same systems.",
+          "sources": [
+            {
+              "outlet": "Direktoratet for romvirksomhet",
+              "url": "https://www.romsenter.no/aktuelt/ny-avtale-med-canada-aapner-for-tettere-romsamarbeid-i-arktis",
+              "language": "no",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "Signing date not in packet."
+        },
+        {
+          "date": "2027-02-18",
+          "iso3": [
+            "SWE"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "Swedish National Space Agency sets Space Day for 18 February 2027",
+          "summary": "The agency will hold its next Space Day on the eighteenth of February, twenty twenty-seven. It was announced on the second of November.",
+          "why": "It is the next fixed Swedish space date. No other Swedish decision is dated.",
+          "sources": [
+            {
+              "outlet": "Rymdstyrelsen",
+              "url": "https://www.rymdstyrelsen.se/nyheter/2026/rymddagen-2027-blir-den-18-februari/",
+              "language": "sv",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "Date item."
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "Western and Southern Europe",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "ESP"
+          ],
+          "status": "event",
+          "priority": "P2",
+          "exposure": "opportunity",
+          "title": "European Commission selects Spain to host an IRIS² ground station",
+          "summary": "The Commission has selected Spain to host a ground station for the IRIS² constellation. Spain's SSSIF conference runs in Málaga from the sixteenth to the eighteenth of February.",
+          "why": "Hosting gives Spain a physical role in the European constellation. Siting details are not yet public.",
+          "sources": [
+            {
+              "outlet": "Infoespacial",
+              "url": "https://www.infoespacial.com/texto-diario/mostrar/6114743/comision-europea-selecciona-espana-albergar-estacion-terrestre-constelacion-europea-iris",
+              "language": "es",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Undated; site not named."
+        },
+        {
+          "date": "2026-11-09",
+          "iso3": [
+            "FRA"
+          ],
+          "status": "contract",
+          "priority": "P2",
+          "exposure": "context",
+          "title": "Airbus to deliver IRIS, France's next generation military Earth observation satellites",
+          "summary": "Airbus announced on the ninth of November that it will deliver IRIS, France's next generation military Earth observation satellites. Value and schedule are not in the packet.",
+          "why": "It commits a European prime to a sovereign military imaging capability. The terms will show the delivery timetable.",
+          "sources": [
+            {
+              "outlet": "Airbus",
+              "url": "https://www.airbus.com/en/newsroom/press-releases/2026-11-airbus-to-deliver-iris-frances-next-generation-military-earth-observation-satellites",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Company statement."
+        }
+      ]
+    },
+    {
+      "id": "eurasia",
+      "name": "Eurasia and Central Asia",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "ARM"
+          ],
+          "status": "statement",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Armenia's regulator and SpaceX discuss Starlink and a possible three-satellite launch",
+          "summary": "Armenia's Public Services Regulatory Commission and SpaceX have discussed satellite internet and mobile communications. Talks also covered Grok in education and a possible launch of three satellites. No agreement is recorded.",
+          "why": "Armenia is weighing a direct SpaceX relationship. No date is set.",
+          "sources": [
+            {
+              "outlet": "ARKA-Telecom",
+              "url": "https://arkatelecom.am/en/news/telecom/armenia-and-spacex-discuss-use-of-grok-in-education-and-potential-launch-of-three-satellites/",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "ARKA-Telecom",
+              "url": "https://arkatelecom.am/en/news/telecom/starlink-in-armenia-psrc-and-spacex-discuss-development-of-satellite-internet-and-mobile-communicati/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Undated talks."
+        }
+      ]
+    },
+    {
+      "id": "mena",
+      "name": "Türkiye, Middle East and Africa",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "TUR"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Türkiye schedules a new microsatellite for 2028 and a Turkic states satellite for 2027",
+          "summary": "Trade press says a new Turkish microsatellite will launch in twenty twenty-eight. A joint satellite of the Turkic states is due in twenty twenty-seven. No dates within those years are given.",
+          "why": "They are the two dated Turkish launch targets. The budget split is still unknown.",
+          "sources": [
+            {
+              "outlet": "Haber.Aero",
+              "url": "https://haber.aero/aero-gundem/turkiyenin-yeni-mikro-uydusu-2028de-firlatilacak/",
+              "language": "tr",
+              "type": "national-language"
+            },
+            {
+              "outlet": "Haber.Aero",
+              "url": "https://haber.aero/aero-gundem/turk-devletlerinin-ortak-uydusu-2027de-uzaya-gonderilecek/",
+              "language": "tr",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Headlines only."
+        },
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "KWT"
+          ],
+          "status": "agreement",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Kuwait University signs agreement with KFAS for a national project",
+          "summary": "Under directives from the Amir, Kuwait University signed with the Kuwait Foundation for the Advancement of Sciences. The agreement is to establish and operate a Kuwait national project. The packet text is truncated.",
+          "why": "Kuwait is building a national science capability. The scope is not clear.",
+          "sources": [
+            {
+              "outlet": "Kuwait University",
+              "url": "https://vpaa.ku.edu.kw/media-center/news/kfas24",
+              "language": "en",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "Title truncated; scope unknown."
+        }
+      ]
+    },
+    {
+      "id": "asia_pac",
+      "name": "Asia Pacific",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "AUS"
+          ],
+          "status": "contract",
+          "priority": "P2",
+          "exposure": "opportunity",
+          "title": "Curtin University signs with SSC Space for three Binar satellite missions",
+          "summary": "Curtin University signed with SSC Space for three Binar missions. Gilmour Space Technologies indicates a Hyperflight-1 test in January twenty twenty-seven. ESA still awaits an Australian funding commitment for the Bennell-Pegg spaceflight.",
+          "why": "Australia's university and launch programs have dated steps ahead. The Bennell-Pegg funding is unresolved.",
+          "sources": [
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/industry/7394-curtin-university-signs-with-ssc-space-for-three-binar-satellite-missions",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/launch/7392-gilmour-space-technologies-indicates-hyperflight-1-test-in-january-2027",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/launch/7391-clock-ticking-as-esa-awaits-australian-funding-commitment-for-bennell-pegg-spaceflight",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Contract value not in packet."
+        },
+        {
+          "date": "2026-12",
+          "iso3": [
+            "JPN"
+          ],
+          "status": "statement",
+          "priority": "P3",
+          "exposure": "policy risk",
+          "title": "Japan's Cabinet Office seeks comment on draft rules for the amended launch and satellite law",
+          "summary": "The Cabinet Office has opened public comment on draft ordinances implementing law number thirty-nine of this year. They cover launches, satellite management and space resources activity.",
+          "why": "These rules set how Japan's amended space law will operate. The comment deadline is not in the packet.",
+          "sources": [
+            {
+              "outlet": "Cabinet Office Space Policy",
+              "url": "https://www8.cao.go.jp/space/application/documents/39iken.pdf",
+              "language": "ja",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "Deadline unknown."
+        }
+      ]
+    },
+    {
+      "id": "americas",
+      "name": "Americas",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "iso3": [
+            "PRY"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Paraguay's second satellite GuaraniSat-2 launches with a Japanese donation behind its satellite work",
+          "summary": "Paraguay's second satellite, GuaraniSat-2, has launched. Japan has agreed a donation of twenty-four million dollars for satellite technology.",
+          "why": "Paraguay is building a satellite program with Japanese funding. Coverage in the packet is undated.",
+          "sources": [
+            {
+              "outlet": "Última Hora",
+              "url": "https://www.ultimahora.com/paraguay-lanza-su-segundo-satelite-al-espacio-claves-y-el-impacto-de-guaranisat-2",
+              "language": "es",
+              "type": "national-language"
+            },
+            {
+              "outlet": "Última Hora",
+              "url": "https://www.ultimahora.com/paraguay-y-japon-sellan-acuerdo-de-donacion-de-usd-24-millones-para-desarrollar-tecnologia-satelital",
+              "language": "es",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Undated; launch date not stated."
+        },
+        {
+          "date": "2026-11-27",
+          "iso3": [
+            "USA"
+          ],
+          "status": "event",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "NASA takes ownership of the X-59 supersonic aircraft",
+          "summary": "NASA has taken ownership of the X-59 experimental supersonic aircraft from Skunk Works. Artemis proposals remain due on the eighth of December.",
+          "why": "The aircraft moves from the builder's test to NASA's research phase. The Artemis deadline is the next dated step.",
+          "sources": [
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/nasa/7389-nasa-hands-over-x-59-supersonic-aircraft-to-skunk-works",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "A21",
+              "url": "https://a21.com.mx/aeroespacial/2026/11/30/asume-nasa-la-propiedad-de-la-aeronave-supersonica-experimental-x-59/",
+              "language": "es",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Artemis date from thread notes."
+        }
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "rank": "P1",
+      "title": "SpaceX one-million-satellite approval",
+      "status": "event",
+      "exposure": "policy risk",
+      "implication": "The licence is granted but its conditions and any challenge are unknown.",
+      "iso3": [
+        "USA"
+      ],
+      "next": null
+    },
+    {
+      "rank": "P2",
+      "title": "Ariane 6 Metop-SGB1 launch",
+      "status": "event",
+      "exposure": "context",
+      "implication": "The next Ariane 6 flight is dated after a successful tenth mission.",
+      "iso3": [
+        "FRA"
+      ],
+      "next": {
+        "date": "2026-12-17",
+        "event": "Ariane 6 launch with Metop-SGB1"
+      }
+    },
+    {
+      "rank": "P2",
+      "title": "Rome meeting and Commission competition fund",
+      "status": "statement",
+      "exposure": "opportunity",
+      "implication": "The five-fold fund recommendation awaits adoption.",
+      "iso3": [
+        "BEL"
+      ],
+      "next": {
+        "date": "2026-12-15",
+        "event": "Rome"
+      }
+    },
+    {
+      "rank": "P3",
+      "title": "Artemis proposals",
+      "status": "event",
+      "exposure": "opportunity",
+      "implication": "Proposals for the awards of the ninth of November are due.",
+      "iso3": [
+        "USA"
+      ],
+      "next": {
+        "date": "2026-12-08",
+        "event": "Artemis proposals due"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "date": "2026-12-08",
+      "event": "Artemis proposals due",
+      "where": "United States",
+      "iso3": [
+        "USA"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Rome",
+      "where": "Italy",
+      "iso3": [
+        "ITA"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Ariane 6 launch with Metop-SGB1",
+      "where": "Europe",
+      "iso3": [
+        "FRA"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2027-01-01",
+      "event": "Martin Werner becomes ArianeGroup chief operating officer",
+      "iso3": [
+        "FRA"
+      ],
+      "status": "announced",
+      "why": "It is a leadership change at the Ariane 6 prime contractor."
+    },
+    {
+      "date": "2027-01",
+      "event": "Gilmour Hyperflight-1 test indicated",
+      "iso3": [
+        "AUS"
+      ],
+      "status": "indicated",
+      "why": "It is Australia's next launch test."
+    },
+    {
+      "date": "2027-02-16",
+      "event": "SSSIF opens in Málaga",
+      "iso3": [
+        "ESP"
+      ],
+      "status": "scheduled",
+      "why": "It is the main Spanish industry gathering."
+    },
+    {
+      "date": "2027-02-18",
+      "event": "Swedish Space Day",
+      "iso3": [
+        "SWE"
+      ],
+      "status": "scheduled",
+      "why": "It is the next Swedish agency event."
+    }
+  ],
+  "competitive_watch": [],
+  "countries": [
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "items": []
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "items": []
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "items": []
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium (Commission)",
+      "items": []
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "items": []
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "items": []
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "items": []
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "items": []
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "items": []
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "items": []
+    },
+    {
+      "iso3": "TUR",
+      "name": "Türkiye",
+      "items": []
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "items": []
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "items": []
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "items": []
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "items": []
+    }
+  ],
+  "audio_script": "Good morning. It is Tuesday, the first of December, and this is the Sovereign Space ATLAS briefing. An Australian university has signed for three satellite missions with SSC Space. The United States has approved a SpaceX constellation of one million satellites. And Ariane 6 has set its next launch for the seventeenth of December.\n\nThe United States Federal Communications Commission has approved SpaceX's constellation of one million orbital data centre satellites. The approval came on the twenty-fifth of November. The conditions attached to it are not known. Astronomers have objected, and their objection has been heard in Spain as well as in the United States. The pathway now stands at an approval with unpublished conditions. No date for a review or challenge has been set.\n\nIn Europe, Ariane 6 flew its tenth mission on the twenty-fourth of November, carrying thirty-six Amazon Leo satellites into orbit, according to ArianeGroup. The next flight is set for the seventeenth of December, with the Metop-SGB1 weather satellite. The European Commission recommended on the eighteenth of November a five-fold increase in its competition fund for the space industry. That remains a recommendation. The next date is Rome, on the fifteenth of December.\n\nIn Central and Eastern Europe, there is no fresh event. Lithuanian coverage has turned to Russia's Starlink analogue and Ukraine's race against time. A Romanian interview sets out the country's move from presence to relevance in space security. The next date touching the region is Rome, on the fifteenth of December.\n\nIn Norway, the space directorate and the Canadian Space Agency have signed a new agreement for closer Arctic cooperation. The directorate also points to a record gathering at Andøya on jamming of timing and navigation systems. In Sweden, the next Space Day is the eighteenth of February, twenty twenty-seven.\n\nIn Spain, the European Commission has selected the country to host a ground station for the IRIS-squared constellation. In France, Airbus announced on the ninth of November that it will deliver IRIS, the country's next generation military Earth observation satellites. The next dated event in the region is the SSSIF conference in Málaga, from the sixteenth to the eighteenth of February.\n\nIn Armenia, the public services regulator and SpaceX have discussed satellite internet, mobile communications and a possible launch of three satellites. No agreement is recorded. In Ukraine, the government said on the twelfth of November that access to Starshield has been further restricted. SpaceX has made no public statement.\n\nIn Türkiye, trade press says a new microsatellite will launch in twenty twenty-eight, and a joint satellite of the Turkic states in twenty twenty-seven. In the Gulf, Kuwait University has signed an agreement with the Kuwait Foundation for the Advancement of Sciences, under directives from the Amir, to establish and operate a Kuwait national project. No dates are set for either.\n\nIn Australia, Curtin University has signed with SSC Space for three Binar satellite missions. Gilmour Space Technologies has indicated a Hyperflight-1 test in January, twenty twenty-seven. ESA is still waiting for an Australian funding commitment for the Bennell-Pegg spaceflight. In Japan, the Cabinet Office has opened public comment on draft rules for the amended law on launches and satellite management.\n\nIn Paraguay, the second satellite, GuaraniSat-2, has launched, and Japan has agreed a donation of twenty-four million dollars for satellite technology. In the United States, Cerberus Capital Management has bought the satellite manufacturing business of Airbus U.S. Space and Defense, announced on the twenty-fourth of November. NASA has taken ownership of the X-59 supersonic aircraft. Artemis proposals are due on the eighth of December. The cause of the Vulcan Centaur failure of the fifteenth of November is still not stated.\n\nWhat we are tracking this week is the Artemis proposal deadline on the eighth of December, and the conditions on the SpaceX approval. What we are tracking this month is Rome on the fifteenth of December and the Ariane 6 launch of Metop-SGB1 on the seventeenth of December. Heads-up dates: Martin Werner becomes ArianeGroup chief operating officer on the first of January, Gilmour's test is indicated for January, the SSSIF conference opens in Málaga on the sixteenth of February, and Sweden's Space Day is the eighteenth of February. Blue Origin's January return remains unconfirmed. That is the briefing for Tuesday, the first of December.",
+  "audio_sections": [
+    {
+      "id": "opening",
+      "title": "Opening",
+      "text": "Good morning. It is Tuesday, the first of December, and this is the Sovereign Space ATLAS briefing. An Australian university has signed for three satellite missions with SSC Space. The United States has approved a SpaceX constellation of one million satellites. And Ariane 6 has set its next launch for the seventeenth of December."
+    },
+    {
+      "id": "top",
+      "title": "Top story",
+      "text": "The United States Federal Communications Commission has approved SpaceX's constellation of one million orbital data centre satellites. The approval came on the twenty-fifth of November. The conditions attached to it are not known. Astronomers have objected, and their objection has been heard in Spain as well as in the United States. The pathway now stands at an approval with unpublished conditions. No date for a review or challenge has been set."
+    },
+    {
+      "id": "esa_eu",
+      "title": "ESA and EU",
+      "text": "In Europe, Ariane 6 flew its tenth mission on the twenty-fourth of November, carrying thirty-six Amazon Leo satellites into orbit, according to ArianeGroup. The next flight is set for the seventeenth of December, with the Metop-SGB1 weather satellite. The European Commission recommended on the eighteenth of November a five-fold increase in its competition fund for the space industry. That remains a recommendation. The next date is Rome, on the fifteenth of December."
+    },
+    {
+      "id": "cee",
+      "title": "Central and Eastern Europe",
+      "text": "In Central and Eastern Europe, there is no fresh event. Lithuanian coverage has turned to Russia's Starlink analogue and Ukraine's race against time. A Romanian interview sets out the country's move from presence to relevance in space security. The next date touching the region is Rome, on the fifteenth of December."
+    },
+    {
+      "id": "nordics",
+      "title": "Nordics",
+      "text": "In Norway, the space directorate and the Canadian Space Agency have signed a new agreement for closer Arctic cooperation. The directorate also points to a record gathering at Andøya on jamming of timing and navigation systems. In Sweden, the next Space Day is the eighteenth of February, twenty twenty-seven."
+    },
+    {
+      "id": "west",
+      "title": "Western and Southern Europe",
+      "text": "In Spain, the European Commission has selected the country to host a ground station for the IRIS-squared constellation. In France, Airbus announced on the ninth of November that it will deliver IRIS, the country's next generation military Earth observation satellites. The next dated event in the region is the SSSIF conference in Málaga, from the sixteenth to the eighteenth of February."
+    },
+    {
+      "id": "eurasia",
+      "title": "Eurasia and Central Asia",
+      "text": "In Armenia, the public services regulator and SpaceX have discussed satellite internet, mobile communications and a possible launch of three satellites. No agreement is recorded. In Ukraine, the government said on the twelfth of November that access to Starshield has been further restricted. SpaceX has made no public statement."
+    },
+    {
+      "id": "mena",
+      "title": "Türkiye, Middle East and Africa",
+      "text": "In Türkiye, trade press says a new microsatellite will launch in twenty twenty-eight, and a joint satellite of the Turkic states in twenty twenty-seven. In the Gulf, Kuwait University has signed an agreement with the Kuwait Foundation for the Advancement of Sciences, under directives from the Amir, to establish and operate a Kuwait national project. No dates are set for either."
+    },
+    {
+      "id": "asia_pac",
+      "title": "Asia Pacific",
+      "text": "In Australia, Curtin University has signed with SSC Space for three Binar satellite missions. Gilmour Space Technologies has indicated a Hyperflight-1 test in January, twenty twenty-seven. ESA is still waiting for an Australian funding commitment for the Bennell-Pegg spaceflight. In Japan, the Cabinet Office has opened public comment on draft rules for the amended law on launches and satellite management."
+    },
+    {
+      "id": "americas",
+      "title": "Americas",
+      "text": "In Paraguay, the second satellite, GuaraniSat-2, has launched, and Japan has agreed a donation of twenty-four million dollars for satellite technology. In the United States, Cerberus Capital Management has bought the satellite manufacturing business of Airbus U.S. Space and Defense, announced on the twenty-fourth of November. NASA has taken ownership of the X-59 supersonic aircraft. Artemis proposals are due on the eighth of December. The cause of the Vulcan Centaur failure of the fifteenth of November is still not stated."
+    },
+    {
+      "id": "close",
+      "title": "Close",
+      "text": "What we are tracking this week is the Artemis proposal deadline on the eighth of December, and the conditions on the SpaceX approval. What we are tracking this month is Rome on the fifteenth of December and the Ariane 6 launch of Metop-SGB1 on the seventeenth of December. Heads-up dates: Martin Werner becomes ArianeGroup chief operating officer on the first of January, Gilmour's test is indicated for January, the SSSIF conference opens in Málaga on the sixteenth of February, and Sweden's Space Day is the eighteenth of February. Blue Origin's January return remains unconfirmed. That is the briefing for Tuesday, the first of December."
+    }
+  ],
+  "edition": "06:00 UTC",
+  "generated_at": "2026-12-01T09:21:42+00:00"
+}
