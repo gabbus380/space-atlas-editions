@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-03",
+  "headline": "Launch Australia declines alternative mission proposal for Bennell-Pegg spaceflight",
+  "summary": [
+    "Launch Australia has declined an alternative mission proposal for Katherine Bennell-Pegg's spaceflight, and Australian industry has called the result a depressing own goal.",
+    "Hisdesat has sealed a strategic alliance with Oman over the PAZ radar satellite, and Iceye has offered Spain's defence ministry a sovereign radar satellite within twelve months.",
+    "A report links Nvidia chips to a Chinese satellite network tied to Iranian strikes on United States bases.",
+    "The Gaia data release of the second of December maps billions of stars, and astronomers in Denmark are protesting the approval of SpaceX's one-million-satellite constellation.",
+    "The next dates are Artemis proposals on the eighth of December, Rome on the fifteenth and the Ariane 6 launch on the seventeenth."
+  ],
+  "bottom_line": "The Australian spaceflight for Katherine Bennell-Pegg has moved backwards, with an alternative mission proposal declined and no new decision date published. The next dated event is the Artemis proposal deadline on the eighth of December.",
+  "audio_script": "Good morning. It is Thursday, the third of December, and this is the Sovereign Space ATLAS briefing. Australia has declined an alternative mission proposal for Katherine Bennell-Pegg's spaceflight. Hisdesat has sealed a strategic alliance with Oman over the PAZ radar satellite. And a report links American chips to a Chinese satellite network tied to Iranian strikes.\n\nLaunch Australia has declined an alternative mission proposal for the spaceflight of Katherine Bennell-Pegg. Australian industry has called the result a depressing own goal, and an indication of empty space promises. On the twenty-seventh of November, the European Space Agency was still waiting on Australian funding. No new decision date has been published.\n\nIn Europe, the next Ariane 6 flight is set for the seventeenth of December, carrying the Metop-SGB1 weather satellite. The tenth Ariane 6 flew on the twenty-fourth of November with thirty-six Amazon Leo satellites. Rome on the fifteenth of December remains the date to watch. The vote of the tenth of November produced no outcome, and MaiaSpace is unsigned. The European Commission has recommended raising its competition fund fivefold. Gaia's fourth data release, on the second of December, maps billions of stars over five years. It also points to about twenty hidden black holes and five hundred and fifty exoplanets.\n\nIn Ukraine, access to Starshield stands where it did. President Zelenskyy raised it on the twelfth of November. SpaceX has made no statement, and the hope of service by the middle of 2027 is unchanged.\n\nIn Denmark, astronomers are protesting the American approval of SpaceX's constellation of one million satellites. They say it will change the night sky for everyone. The approval came on the twenty-fifth of November, and its conditions are not yet known. In Sweden, Iceye has signed an agreement to strengthen Swedish space capability.\n\nIn Spain, Iceye has offered the defence ministry a sovereign radar satellite within twelve months. Hisdesat has sealed its alliance with Oman for the operation of the PAZ radar satellite. Separately, Cisco and Thales Alenia Space have joined to build the first European computing infrastructure in orbit.\n\nIn Armenia, the telecoms regulator and SpaceX have discussed satellite internet and mobile communications. The talks also covered the use of Grok in education and a possible launch of three satellites. No decision date has been given.\n\nIn the Gulf region, a report says Nvidia chips trained artificial intelligence for a Chinese satellite network linked to Iranian strikes on United States bases. The headline does not say who made the claim, so it stays a report. In Algeria, the space agency has published its account of the twentieth meeting of the international committee on satellite navigation, held in Goa, India, from the twenty-fifth to the thirtieth of October. It also marks ten years of the Alsat-2B satellite in orbit.\n\nIn Japan, the Cabinet Office has opened a public comment period on draft rules under the amended law on satellite launches and satellite management. The draft also covers the law on space resources activities. In Australia, Curtin University has signed with SSC Space for three Binar satellite missions.\n\nIn Mexico, the SpaceX debris dispute stands where it was. Mexico requested talks on the twenty-sixth of November, and a sanctions headline followed on the twenty-seventh. Details are not yet known. In the United States, the Space Force has awarded KMI Space a thirty-four million dollar contract for maneuverable spacecraft. Vulcan Centaur failed on the fifteenth of November, and its cause and next flight are unknown.\n\nWhat we are tracking this week is the Artemis proposal deadline on the eighth of December, and any statement on the conditions of the SpaceX approval or on the Mexican sanctions. What we are tracking this month is Rome on the fifteenth of December and the Ariane 6 launch with Metop-SGB1 on the seventeenth. The heads-up dates are the eighth, the fifteenth and the seventeenth of December, and the first of January, when Martin Werner becomes chief operating officer of ArianeGroup. Further out, the Swedish Space Day falls on the eighteenth of February. That is the briefing for Thursday, the third of December.",
+  "audio_sections": [
+    {
+      "id": "opening",
+      "title": "Opening",
+      "text": "Good morning. It is Thursday, the third of December, and this is the Sovereign Space ATLAS briefing. Australia has declined an alternative mission proposal for Katherine Bennell-Pegg's spaceflight. Hisdesat has sealed a strategic alliance with Oman over the PAZ radar satellite. And a report links American chips to a Chinese satellite network tied to Iranian strikes."
+    },
+    {
+      "id": "top",
+      "title": "Top story",
+      "text": "Launch Australia has declined an alternative mission proposal for the spaceflight of Katherine Bennell-Pegg. Australian industry has called the result a depressing own goal, and an indication of empty space promises. On the twenty-seventh of November, the European Space Agency was still waiting on Australian funding. No new decision date has been published."
+    },
+    {
+      "id": "esa_eu",
+      "title": "ESA and EU",
+      "text": "In Europe, the next Ariane 6 flight is set for the seventeenth of December, carrying the Metop-SGB1 weather satellite. The tenth Ariane 6 flew on the twenty-fourth of November with thirty-six Amazon Leo satellites. Rome on the fifteenth of December remains the date to watch. The vote of the tenth of November produced no outcome, and MaiaSpace is unsigned. The European Commission has recommended raising its competition fund fivefold. Gaia's fourth data release, on the second of December, maps billions of stars over five years. It also points to about twenty hidden black holes and five hundred and fifty exoplanets."
+    },
+    {
+      "id": "cee",
+      "title": "Central and Eastern Europe",
+      "text": "In Ukraine, access to Starshield stands where it did. President Zelenskyy raised it on the twelfth of November. SpaceX has made no statement, and the hope of service by the middle of 2027 is unchanged."
+    },
+    {
+      "id": "nordics",
+      "title": "Nordics",
+      "text": "In Denmark, astronomers are protesting the American approval of SpaceX's constellation of one million satellites. They say it will change the night sky for everyone. The approval came on the twenty-fifth of November, and its conditions are not yet known. In Sweden, Iceye has signed an agreement to strengthen Swedish space capability."
+    },
+    {
+      "id": "west",
+      "title": "Western and Southern Europe",
+      "text": "In Spain, Iceye has offered the defence ministry a sovereign radar satellite within twelve months. Hisdesat has sealed its alliance with Oman for the operation of the PAZ radar satellite. Separately, Cisco and Thales Alenia Space have joined to build the first European computing infrastructure in orbit."
+    },
+    {
+      "id": "eurasia",
+      "title": "Eurasia and Central Asia",
+      "text": "In Armenia, the telecoms regulator and SpaceX have discussed satellite internet and mobile communications. The talks also covered the use of Grok in education and a possible launch of three satellites. No decision date has been given."
+    },
+    {
+      "id": "mena",
+      "title": "Türkiye, Middle East and Africa",
+      "text": "In the Gulf region, a report says Nvidia chips trained artificial intelligence for a Chinese satellite network linked to Iranian strikes on United States bases. The headline does not say who made the claim, so it stays a report. In Algeria, the space agency has published its account of the twentieth meeting of the international committee on satellite navigation, held in Goa, India, from the twenty-fifth to the thirtieth of October. It also marks ten years of the Alsat-2B satellite in orbit."
+    },
+    {
+      "id": "asia_pac",
+      "title": "Asia Pacific",
+      "text": "In Japan, the Cabinet Office has opened a public comment period on draft rules under the amended law on satellite launches and satellite management. The draft also covers the law on space resources activities. In Australia, Curtin University has signed with SSC Space for three Binar satellite missions."
+    },
+    {
+      "id": "americas",
+      "title": "Americas",
+      "text": "In Mexico, the SpaceX debris dispute stands where it was. Mexico requested talks on the twenty-sixth of November, and a sanctions headline followed on the twenty-seventh. Details are not yet known. In the United States, the Space Force has awarded KMI Space a thirty-four million dollar contract for maneuverable spacecraft. Vulcan Centaur failed on the fifteenth of November, and its cause and next flight are unknown."
+    },
+    {
+      "id": "close",
+      "title": "Close",
+      "text": "What we are tracking this week is the Artemis proposal deadline on the eighth of December, and any statement on the conditions of the SpaceX approval or on the Mexican sanctions. What we are tracking this month is Rome on the fifteenth of December and the Ariane 6 launch with Metop-SGB1 on the seventeenth. The heads-up dates are the eighth, the fifteenth and the seventeenth of December, and the first of January, when Martin Werner becomes chief operating officer of ArianeGroup. Further out, the Swedish Space Day falls on the eighteenth of February. That is the briefing for Thursday, the third of December."
+    }
+  ],
+  "global": [
+    {
+      "date": "2026-12-03",
+      "iso3": [
+        "CHN",
+        "IRN",
+        "USA"
+      ],
+      "status": "overview",
+      "priority": "P2",
+      "exposure": "policy risk",
+      "title": "Report links Nvidia chips to Chinese satellite network tied to Iranian strikes on US bases",
+      "summary": "A report says Nvidia chips trained artificial intelligence for a Chinese satellite network linked to Iranian strikes on United States bases. Only the headline is in the packet, and it does not say who made the claim.",
+      "why": "It bears on export controls for AI chips used in satellite systems. The claim is unverified and stays a report.",
+      "sources": [
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/economy/-nvidia-chips-trained-ai-for-chinese-satellite-network-linked-to-iranian-strikes-on-us-bases-report/4146668",
+          "language": "en",
+          "type": "press"
+        },
+        {
+          "outlet": "Ny Teknik",
+          "url": "https://www.nyteknik.se/tech/amerikanska-nvidia-chip-kopplas-till-iranska-satellitattacker/4519484",
+          "language": "sv",
+          "type": "press"
+        }
+      ],
+      "bar": "Headline only; attribution unknown. Hold as report until body text is seen."
+    },
+    {
+      "date": "2026-12-03",
+      "iso3": [
+        "USA",
+        "DNK"
+      ],
+      "status": "statement",
+      "priority": "P2",
+      "exposure": "policy risk",
+      "title": "Astronomers protest FCC approval of SpaceX one-million-satellite constellation",
+      "summary": "Astronomers in Denmark say the approval will change the night sky for everyone. The FCC approval was given on the twenty-fifth of November, and its conditions are still not known.",
+      "why": "The approval sets a precedent for orbital data centre constellations. Conditions would show how much scrutiny the licence carries.",
+      "sources": [
+        {
+          "outlet": "Videnskab.dk",
+          "url": "https://videnskab.dk/rummet/astronomer-i-protest-over-vild-spacex-tilladelse-der-vil-aendre-nattehimlen-for-alle/",
+          "language": "da",
+          "type": "press"
+        },
+        {
+          "outlet": "Via Satellite",
+          "url": "http://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/?itm_source=parsely-api",
+          "language": "en",
+          "type": "press"
+        }
+      ],
+      "bar": "Standing thread; protest is the only new element."
+    },
+    {
+      "date": "2026-12-02",
+      "iso3": [
+        "ESA"
+      ],
+      "status": "event",
+      "priority": "P3",
+      "exposure": "context",
+      "title": "ESA publishes Gaia fourth data release mapping billions of stars",
+      "summary": "The Gaia release of the second of December maps billions of stars over five years. A Spanish report puts the hidden black holes at about twenty and the exoplanets at 550.",
+      "why": "It is a major European science dataset. Black hole counts have differed between reports.",
+      "sources": [
+        {
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/science/2026-12-02/gaia-telescope-dr4-detections/107445682",
+          "language": "en",
+          "type": "press"
+        },
+        {
+          "outlet": "ABC (Spain)",
+          "url": "https://www.abc.es/ciencia/mayor-mapa-via-lactea-desvela-veintena-agujeros-20261202100945-nt.html",
+          "language": "es",
+          "type": "national-language"
+        }
+      ],
+      "bar": "Filed yesterday as top story; today only follow-up coverage. Counts still conflict."
+    },
+    {
+      "date": "2026-12-03",
+      "iso3": [
+        "FRA",
+        "ITA",
+        "USA"
+      ],
+      "status": "agreement",
+      "priority": "P3",
+      "exposure": "opportunity",
+      "title": "Cisco and Thales Alenia Space ally to build first European computing infrastructure in orbit",
+      "summary": "Cisco and Thales Alenia Space have joined to create the first European computing infrastructure in orbit. No value or date is in the headline.",
+      "why": "It adds a European orbital computing effort alongside the Nvidia and SpaceX platform. Terms are unknown.",
+      "sources": [
+        {
+          "outlet": "Infoespacial",
+          "url": "https://www.infoespacial.com/texto-diario/mostrar/6117885/cisco-thales-alenia-space-alian-crear-primera-infraestructura-europea-computacion-orbita",
+          "language": "es",
+          "type": "national-language"
+        }
+      ],
+      "bar": "Headline only; undated in packet."
+    }
+  ],
+  "regions": [
+    {
+      "id": "esa_eu",
+      "name": "ESA and EU",
+      "items": [
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "FRA",
+            "ESA"
+          ],
+          "status": "overview",
+          "priority": "P2",
+          "exposure": "context",
+          "title": "ArianeGroup holds Ariane 6 launch of Metop-SGB1 for the seventeenth of December",
+          "summary": "The tenth Ariane 6 flew on the twenty-fourth of November with 36 Amazon Leo satellites. The next flight is the seventeenth of December with Metop-SGB1. Rome on the fifteenth of December remains the date for the European vote that had no outcome on the tenth of November, and MaiaSpace is unsigned.",
+          "why": "Two European dates fall within three days. Neither outcome is known.",
+          "sources": [
+            {
+              "outlet": "ArianeGroup",
+              "url": "https://www.ariane.group/en/news/ariane-6-nachster-start-am-17-dezember-2026-mit-dem-wettersatelliten-metop-sgb1/",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "ArianeGroup",
+              "url": "https://www.ariane.group/en/news/ariane-6-successfully-transports-another-36-amazon-leo-satellites-into-orbit-on-its-10th-flight/",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "Via Satellite",
+              "url": "https://www.satellitetoday.com/government-military/2026/11/18/european-commission-recommends-increasing-competition-fund-5x-to-mobilize-space-industry/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Standing situation; the Rome description rests on earlier notes, not today's packet."
+        }
+      ]
+    },
+    {
+      "id": "cee",
+      "name": "Central and Eastern Europe",
+      "items": [
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "UKR"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "SpaceX stays silent on Starshield for Ukraine",
+          "summary": "President Zelenskyy raised Starshield access on the twelfth of November. SpaceX has made no statement. The hope of service by mid-2027 is unchanged.",
+          "why": "Ukraine's access depends on a company that has not spoken. No date is set before mid-2027.",
+          "sources": [
+            {
+              "outlet": "TV3 Lietuva",
+              "url": "https://www.tv3.lt/naujiena/naujienos/rusijai-kritiskai-svarbus-starlink-analogas-palydovai-zombiai-ir-ukrainos-lenktynes-su-laiku-n1553523",
+              "language": "lt",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Source is a related Lithuanian headline only; the facts rest on the standing thread."
+        }
+      ]
+    },
+    {
+      "id": "nordics",
+      "name": "Nordics",
+      "items": [
+        {
+          "date": "2026-12-02",
+          "iso3": [
+            "DNK",
+            "USA"
+          ],
+          "status": "statement",
+          "priority": "P3",
+          "exposure": "policy risk",
+          "title": "Danish astronomers protest SpaceX one-million-satellite approval",
+          "summary": "Astronomers say the approval will change the night sky for everyone. The approval was given on the twenty-fifth of November and its conditions are unknown.",
+          "why": "Opposition is now coming from the scientific community in Europe. Conditions remain the open question.",
+          "sources": [
+            {
+              "outlet": "Videnskab.dk",
+              "url": "https://videnskab.dk/rummet/astronomer-i-protest-over-vild-spacex-tilladelse-der-vil-aendre-nattehimlen-for-alle/",
+              "language": "da",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Same thread as global item; Danish angle only."
+        },
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "SWE",
+            "FIN"
+          ],
+          "status": "agreement",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Iceye signs agreement to strengthen Swedish space capability",
+          "summary": "Iceye has signed an agreement to strengthen Swedish space capability. Terms are not in the headline.",
+          "why": "It adds to Nordic radar satellite capacity. Value and counterparty are unknown.",
+          "sources": [
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/global/7397-iceye-signs-agreement-to-strengthen-swedish-space-capability",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Headline only; Iceye nationality not in packet, Finnish given from general knowledge, check."
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "Western and Southern Europe",
+      "items": [
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "ESP",
+            "OMN"
+          ],
+          "status": "agreement",
+          "priority": "P2",
+          "exposure": "opportunity",
+          "title": "Hisdesat seals strategic alliance with Oman for PAZ radar satellite",
+          "summary": "Hisdesat has sealed a strategic alliance with Oman for the exploitation of the PAZ radar satellite. Separately, Iceye has offered Spain's defence ministry a sovereign radar satellite in twelve months.",
+          "why": "It extends a Spanish satellite into a Gulf partnership. It also shows competition for Spain's sovereign radar capacity.",
+          "sources": [
+            {
+              "outlet": "Infoespacial",
+              "url": "https://www.infoespacial.com/texto-diario/mostrar/6119174/hisdesat-sella-alianza-estrategica-oman-explotacion-satelite-radar-paz",
+              "language": "es",
+              "type": "national-language"
+            },
+            {
+              "outlet": "Infoespacial",
+              "url": "https://www.infoespacial.com/texto-diario/mostrar/6119219/iceye-ofrece-defensa-satelite-radar-soberano-12-meses",
+              "language": "es",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Headlines only; terms unknown."
+        }
+      ]
+    },
+    {
+      "id": "eurasia",
+      "name": "Eurasia and Central Asia",
+      "items": [
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "ARM",
+            "USA"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "opportunity",
+          "title": "Armenian regulator and SpaceX discuss Starlink, Grok and three satellites",
+          "summary": "The Armenian regulator PSRC and SpaceX have discussed satellite internet and mobile communications. Talks also covered Grok in education and a possible launch of three satellites. No decision date has been published.",
+          "why": "It would tie Armenia's connectivity to a single foreign provider. No agreement is in the packet.",
+          "sources": [
+            {
+              "outlet": "ARKA-Telecom",
+              "url": "https://arkatelecom.am/en/news/telecom/starlink-in-armenia-psrc-and-spacex-discuss-development-of-satellite-internet-and-mobile-communicati/",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "ARKA-Telecom",
+              "url": "https://arkatelecom.am/en/news/telecom/armenia-and-spacex-discuss-use-of-grok-in-education-and-potential-launch-of-three-satellites/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Filed 2 December; standing situation only."
+        }
+      ]
+    },
+    {
+      "id": "mena",
+      "name": "Türkiye, Middle East and Africa",
+      "items": [
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "DZA",
+            "IND"
+          ],
+          "status": "overview",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "Algerian Space Agency reports on satellite navigation committee meeting in Goa",
+          "summary": "ASAL has published its account of the twentieth meeting of the international committee on global navigation satellite systems, in Goa from the twenty-fifth to the thirtieth of October. It also marks ten years of Alsat-2B in orbit.",
+          "why": "It shows Algeria's participation in international navigation talks. No decision or date follows from it.",
+          "sources": [
+            {
+              "outlet": "ASAL",
+              "url": "https://asal.dz/?p=13593",
+              "language": "fr",
+              "type": "government-or-embassy"
+            },
+            {
+              "outlet": "ASAL",
+              "url": "https://asal.dz/?p=13542",
+              "language": "fr",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "Publication date not in packet; Gulf Nvidia report spoken in this section is the global item."
+        }
+      ]
+    },
+    {
+      "id": "asia_pac",
+      "name": "Asia Pacific",
+      "items": [
+        {
+          "date": "2026-12-02",
+          "iso3": [
+            "AUS"
+          ],
+          "status": "event",
+          "priority": "P1",
+          "exposure": "policy risk",
+          "title": "Launch Australia declines alternative mission proposal for Bennell-Pegg spaceflight",
+          "summary": "Launch Australia has declined an alternative mission proposal for Katherine Bennell-Pegg's spaceflight. Industry called the result a depressing own goal. On the twenty-seventh of November ESA was still awaiting funding.",
+          "why": "It moves the Australian astronaut's flight backwards. No new decision date is published.",
+          "sources": [
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/launch/7395-australia-declines-alternative-mission-proposal-for-katherine-bennell-pegg-space-flight",
+              "language": "en",
+              "type": "press"
+            },
+            {
+              "outlet": "Space Connect",
+              "url": "https://www.spaceconnectonline.com.au/industry/7398-depressing-own-goal-space-flight-result-an-indication-of-australia-s-empty-space-promises",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Headlines only; who proposed the alternative is not in the packet."
+        },
+        {
+          "date": "2026-12-03",
+          "iso3": [
+            "JPN"
+          ],
+          "status": "statement",
+          "priority": "P3",
+          "exposure": "policy risk",
+          "title": "Japan Cabinet Office opens public comment on draft rules under amended satellite launch law",
+          "summary": "The Cabinet Office is seeking comment on draft rules under the amended law on satellite launches and satellite management, Act 39 of Reiwa 8. The draft also covers the space resources activities law.",
+          "why": "It sets the operating rules for Japanese launch and satellite licensing. The comment deadline is not in the headline.",
+          "sources": [
+            {
+              "outlet": "Cabinet Office Space Policy",
+              "url": "https://www8.cao.go.jp/space/application/documents/39iken.pdf",
+              "language": "ja",
+              "type": "government-or-embassy"
+            }
+          ],
+          "bar": "PDF not read; deadline unknown."
+        }
+      ]
+    },
+    {
+      "id": "americas",
+      "name": "Americas",
+      "items": [
+        {
+          "date": "2026-11-27",
+          "iso3": [
+            "MEX",
+            "USA"
+          ],
+          "status": "overview",
+          "priority": "P2",
+          "exposure": "policy risk",
+          "title": "Mexico's SpaceX debris dispute stays open after sanctions headline",
+          "summary": "Mexico requested talks on the twenty-sixth of November and a sanctions headline followed on the twenty-seventh. No new source today. Details are unknown.",
+          "why": "It is a state-level test of liability for launch debris. Terms and any date are unknown.",
+          "sources": [
+            {
+              "outlet": "A21 (Aeroespacial)",
+              "url": "https://a21.com.mx/opinion/era-espacia/2026/06/05/analisis-del-programa-espacial-mexicano-2026-2030/",
+              "language": "es",
+              "type": "national-language"
+            }
+          ],
+          "bar": "Source is Mexican programme context, not the debris story; facts rest on thread notes."
+        },
+        {
+          "date": "2026-12-02",
+          "iso3": [
+            "USA"
+          ],
+          "status": "contract",
+          "priority": "P3",
+          "exposure": "context",
+          "title": "Space Force awards KMI Space $34 million STRATFI for maneuverable spacecraft",
+          "summary": "The Space Force has awarded KMI Space a 34 million dollar STRATFI contract for maneuverable spacecraft. Vulcan Centaur failed on the fifteenth of November, and its cause and next flight remain unknown.",
+          "why": "It funds manoeuvrable spacecraft for the military. The Vulcan failure leaves US launch capacity uncertain.",
+          "sources": [
+            {
+              "outlet": "Via Satellite",
+              "url": "https://www.satellitetoday.com/government-military/2026/12/02/space-force-awards-kmi-space-a-34m-stratfi-for-maneuverable-spacecraft/",
+              "language": "en",
+              "type": "press"
+            }
+          ],
+          "bar": "Vulcan line is thread note, no source today."
+        }
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "rank": "P2",
+      "title": "Australian astronaut flight set back",
+      "status": "P1",
+      "exposure": "policy risk",
+      "implication": "Launch Australia's refusal of an alternative mission leaves Katherine Bennell-Pegg's spaceflight without a published path.",
+      "iso3": [
+        "AUS"
+      ],
+      "next": null
+    },
+    {
+      "rank": "P2",
+      "title": "SpaceX one-million-satellite approval",
+      "status": "P2",
+      "exposure": "policy risk",
+      "implication": "Approval conditions are still unknown while astronomers' objections grow.",
+      "iso3": [
+        "USA"
+      ],
+      "next": null
+    },
+    {
+      "rank": "P2",
+      "title": "Artemis proposals",
+      "status": "P3",
+      "exposure": "opportunity",
+      "implication": "Proposals for the awards of the ninth of November fall due on the eighth of December.",
+      "iso3": [
+        "USA"
+      ],
+      "next": {
+        "date": "2026-12-08",
+        "event": "Artemis proposals due"
+      }
+    },
+    {
+      "rank": "P2",
+      "title": "Europe: Rome and Ariane 6",
+      "status": "P3",
+      "exposure": "context",
+      "implication": "The tenth of November vote had no outcome and MaiaSpace is unsigned, with Rome and the next Ariane 6 flight both in mid-December.",
+      "iso3": [
+        "FRA",
+        "ITA"
+      ],
+      "next": {
+        "date": "2026-12-15",
+        "event": "Rome"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "date": "2026-12-08",
+      "event": "Artemis proposals due",
+      "where": "United States",
+      "iso3": [
+        "USA"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Rome",
+      "where": "Italy",
+      "iso3": [
+        "ITA"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Ariane 6 launch of Metop-SGB1",
+      "where": "Kourou",
+      "iso3": [
+        "FRA"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Martin Werner takes up post as ArianeGroup chief operating officer",
+      "where": "Europe",
+      "iso3": [
+        "FRA",
+        "DEU"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-12-08",
+      "event": "Artemis proposals due",
+      "iso3": [
+        "USA"
+      ],
+      "status": "scheduled",
+      "why": "Follows the awards of the ninth of November."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Rome",
+      "iso3": [
+        "ITA"
+      ],
+      "status": "scheduled",
+      "why": "Follows the vote of the tenth of November that had no outcome."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Ariane 6 launch with Metop-SGB1",
+      "iso3": [
+        "FRA"
+      ],
+      "status": "scheduled",
+      "why": "Next flight after VA271."
+    },
+    {
+      "date": "2027-02-18",
+      "event": "Rymddagen, Swedish Space Day",
+      "iso3": [
+        "SWE"
+      ],
+      "status": "scheduled",
+      "why": "Annual event of the Swedish National Space Agency."
+    }
+  ],
+  "competitive_watch": [],
+  "countries": [],
+  "edition": "06:00 UTC",
+  "generated_at": "2026-12-03T20:03:46+00:00"
+}

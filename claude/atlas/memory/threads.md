@@ -466,3 +466,16 @@ Episodes:
 - Blue Origin: January return unconfirmed; no source.
 - Swift, Matera, Telesat Lightspeed, Starship, H3: not filed today.
 - New today: Africa Starlink sovereignty debate; Nvidia SpaceX platform; NRO BlackSky; Albacete launch centre step; Armenia SpaceX talks.
+
+
+## 2026-12-03
+- Bennell-Pegg: Launch Australia declined alternative mission 2 December; new decision date unknown.
+- SpaceX million satellites: FCC approval 25 November; astronomers object; conditions unknown.
+- Mexico SpaceX debris: talks request 26 November, sanctions headline 27 November; no new source.
+- Ariane 6: VA271 launched 24 November; next 17 December Metop-SGB1.
+- ESA, EU, Rome: vote 10 November no outcome; MaiaSpace unsigned; Commission fund 5x 18 November; Rome 15 December.
+- Artemis: awards 9 November; proposals due 8 December.
+- Starshield Ukraine: Zelenskyy 12 November; no SpaceX statement; mid-2027 hope unchanged.
+- Vulcan Centaur: failed 15 November; cause and next flight unknown.
+- Armenia SpaceX talks: filed 2 December; no decision date.
+- Blue Origin, Swift, Telesat Lightspeed, Matera, Starship, H3: no source today, not filed.
