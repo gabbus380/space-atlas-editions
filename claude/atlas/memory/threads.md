@@ -479,3 +479,18 @@ Episodes:
 - Vulcan Centaur: failed 15 November; cause and next flight unknown.
 - Armenia SpaceX talks: filed 2 December; no decision date.
 - Blue Origin, Swift, Telesat Lightspeed, Matera, Starship, H3: no source today, not filed.
+
+
+## 2026-12-04
+- Nvidia/Chinese satellite network: report 3 December via Anadolu; headline only; no response.
+- Ariane 6: VA271 launched 24 November; next 17 December Metop-SGB1.
+- ESA/EU/Rome: vote 10 November no outcome; MaiaSpace unsigned; Commission fund 5x 18 November; Rome 15 December.
+- Artemis: proposals due 8 December.
+- Starshield Ukraine: Zelenskyy 12 November; no SpaceX statement; mid-2027 hope unchanged.
+- Vulcan Centaur: failed 15 November; cause and next flight unknown.
+- Bennell-Pegg: declined 2 December; industry reaction 3 December; no new decision date.
+- Armenia SpaceX: no decision date.
+- Mexico SpaceX debris: no new source.
+- Türkiye: 9 billion lira for 2027, 92 billion over three years, no split.
+- Japan: public comment on space law ordinance; H3 transition schedule unknown.
+- Blue Origin, Swift, Telesat Lightspeed, Matera, Starship: no source today, not filed.
